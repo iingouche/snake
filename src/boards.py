@@ -1,8 +1,14 @@
 width = 20
 height = 10
 
+direction = (1, 0)
+
 snake = [(5, 3), (4, 3), (3, 3)]
+
 snake_head = snake[0]
+snake_head = (snake_head[0] + direction[0], snake_head[1] + direction[1])
+
+snake = [snake_head] + snake[:-1]
 
 for y in range(height):
     for x in range(width):
